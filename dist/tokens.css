@@ -1,0 +1,20 @@
+@font-face{font-family:Anton;src:url(fonts/anton.woff) format('woff');font-display:swap}
+@font-face{font-family:Manrope;src:url(fonts/manrope-400.woff) format('woff');font-display:swap}
+@font-face{font-family:Manrope;src:url(fonts/manrope-700.woff) format('woff');font-weight:700;font-display:swap}
+:root{
+ color-scheme:light;--ink:#221b15;--cream:#fff9eb;--white:#fff;--paper:var(--cream);
+ --sun:#ffdf47;--tomato:#c83211;--accent:var(--tomato);--line:rgb(50 34 15/.27);
+ --shade:rgb(56 16 0/.14);--shadow:rgb(55 26 5/.25);--overlay:rgb(29 17 5/.43);
+ --ease:cubic-bezier(.22,.71,.24,1);--quick:230ms;--motion:550ms;--radius:2.3rem;--gutter:4vw;
+ --mast:clamp(5.3rem,7.4vw,7.9rem);--pad:clamp(4rem,7.6vw,10rem);
+ --display:Anton,Impact,'Arial Narrow',sans-serif;
+ --title:clamp(4.4rem,9.6vw,13rem);--h2:clamp(3rem,6.8vw,9rem);--small:.89rem;
+ font:100%/1.5 Manrope,Arial,sans-serif;color:var(--ink);background:var(--cream);
+}
+.orange{--paper:#ffdaba;--halo:#ffebce;--edge:#ffc5a0;--accent:#cc300b;--highlight:#ffdc48}
+.lime{--paper:#e5efaa;--halo:#f8f6cd;--edge:#cde889;--accent:#16512e;--highlight:#f7da4f}
+.cherry{--paper:#ffcad1;--halo:#ffdfdc;--edge:#ffacbf;--accent:#880a32;--highlight:#ffda70}
+.mix{--paper:#ffdf61;--halo:#ffeb91;--edge:#ffd83f;--accent:#a12a12}
+@media(min-width:1940px){:root{font-size:clamp(100%,.84vw,200%)}}
+@media(max-width:760px){:root{--gutter:5.4vw;--mast:4.5rem;--pad:4.3rem;--title:clamp(3.7rem,15vw,6rem);--h2:clamp(3.25rem,12.7vw,5.5rem)}}
+@media(max-height:520px) and (orientation:landscape){:root{--mast:3.65rem;--pad:3.5rem}}

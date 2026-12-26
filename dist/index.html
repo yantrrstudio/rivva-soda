@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffe1bf">
+<meta name="description" content="Explore Rivva botanical sodas. Turn a can, choose a flavor and try the fictional store checkout. A private design concept by Yantrr Studio.">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<title>Rivva — Botanical Soda</title>
+<link rel="icon" href="img/wheel.webp">
+<link rel="preload" href="fonts/anton.woff" as="font" type="font/woff" crossorigin>
+<link rel="preload" href="fonts/manrope-700.woff" as="font" type="font/woff" crossorigin>
+<link rel="stylesheet" href="tokens.css">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="app.mjs"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header>
+ <a class="brand" href="#/" aria-label="Rivva home"><img src="img/rivva.svg" alt="Rivva"><sup>™</sup></a>
+ <nav aria-label="Main"><a href="#/shop">Shop all</a><a href="#/story">Our story</a><a href="#/faq">FAQ</a></nav>
+ <div class="nav-actions">
+ <button class="bag" data-bag aria-haspopup="dialog"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.8 7.5h14.4L21 21H3zM8.4 9V6a3.6 3.6 0 0 1 7.2 0v3"/></svg><span>Bag (<b id="badge">0</b>)</span></button>
+ <button class="menu icon-btn" aria-label="Open menu" aria-haspopup="dialog" data-menu><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 8h20M2 16h20"/></svg></button>
+ </div>
+</header>
+<main id="main" tabindex="-1"><noscript>This interactive concept needs JavaScript to display the store.</noscript></main>
+<footer>
+ <div class="footgrid">
+ <div><span class="label">Botanical soda</span><p>Real fruit. Fine bubbles.<br>Alcohol free.</p></div>
+ <nav aria-label="Shop"><a href="#/shop">Shop all</a><a href="#/drink/blood-orange">Blood Orange</a><a href="#/drink/yuzu-lime">Yuzu Lime</a><a href="#/drink/wild-cherry">Wild Cherry</a><a href="#/drink/mixed-case">Mixed Case</a></nav>
+ <nav aria-label="Information"><a href="#/story">Our story</a><a href="#/faq">FAQ</a><a href="#/contact">Contact</a><a href="#/privacy">Privacy</a></nav>
+ <button data-top>Back to top</button>
+ </div>
+ <a href="#/" class="big-brand" aria-label="Rivva home"></a>
+ <p class="footnote"><span>© Rivva · A Yantrr Studio concept</span><span>Fictional store · No real orders or payments</span></p>
+</footer>
+<dialog id="bag" aria-labelledby="bag-heading"></dialog>
+<dialog id="menu" aria-labelledby="menu-heading"><div class="dialog-head"><span class="label" id="menu-heading">Menu</span><button data-dismiss class="close icon-btn" aria-label="Close menu"></button></div>
+<nav aria-label="Mobile"><a href="#/">Home</a><a href="#/shop">Shop all</a><a href="#/story">Our story</a><a href="#/faq">FAQ</a><a href="#/contact">Contact</a></nav></dialog>
+<div class="sr" role="status" id="live"></div>
+</body>
+</html>

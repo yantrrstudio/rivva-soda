@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="768" viewBox="-200 -200 400 400">
+ <defs>
+  <linearGradient id="metal" x2="93%" y2="51%">
+   <stop stop-color="#676a6e"/><stop offset=".18" stop-color="#eeeeea"/><stop offset=".45" stop-color="#99999b"/><stop offset=".68" stop-color="#d4d1ca"/><stop offset=".92" stop-color="#727375"/><stop offset="1" stop-color="#aaa"/>
+  </linearGradient>
+  <path id="score" d="M-55 25Q0 9 55 25C174 47 111 165 0 165C-115 165 -165 50 -55 25Z"/>
+  <path id="pull" fill-rule="evenodd" d="M-56 22L-61 -88Q-62 -131 0 -136Q62 -135 61 -94L56 22Q55 62 0 62Q-55 62 -56 22ZM-39 -65C-37 -36 38 -36 39 -65Q43 -106 0 -107Q-43 -106 -39 -65ZM-34 -10Q-39 30 0 32Q40 30 33 -10Z"/>
+ </defs>
+ <circle r="203" fill="url(#metal)" stroke="#444" stroke-width="23"/>
+ <circle r="187" fill="none" stroke="#39393c" stroke-width="4"/>
+ <circle r="179" fill="url(#metal)" stroke="#eee" stroke-width="6"/>
+ <use href="#score" stroke="#eeeeea" stroke-width="8" fill="none"/>
+ <use href="#score" stroke="#444" stroke-width="4" fill="url(#metal)"/>
+ <use href="#pull" y="6" x="1" stroke="#444" stroke-width="6" fill="#555"/>
+ <use href="#pull" stroke="#e3e1d9" stroke-width="4" fill="url(#metal)"/>
+ <circle r="14" fill="url(#metal)" stroke="#666" stroke-width="3"/>
+</svg>
